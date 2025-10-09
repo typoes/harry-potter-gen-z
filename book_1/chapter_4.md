@@ -3,7 +3,7 @@
 
 BOOM. They knocked again. Dudley jerked awake.
 
-"Where's the cannon?" he said stupidly, in a smooth-brained fashion.
+"Where's the cannon?" he said stupidly, like a total beta.
 
 There was a crash behind them and Uncle Vernon came sliding into the room. He was holding a rifle in his hands - now they knew what had been in the long, thin package (that's what she said) he had brought with them.
 
@@ -29,22 +29,22 @@ Dudley squeaked and ran to hide behind his mother, who was crouching, terrified,
 
 Harry looked up into the fierce, wild, shadowy face and saw that the beetle eyes were crinkled in a smile.
 
-"Las' time I saw you, you was only an iddy bit," said the giant. "Yeh look a lot like yer dad, but yeh've got yer mom's eyes."
+"Las' time I saw you, you was only smol," said the giant. "Yeh look a lot like yer dad, but yeh've got yer mom's eyes."
 "Oops, not giving them back tho", snarked Harry (in his head, ofc. Ya boi ain't no smooth brain!)
 
-Uncle Vernon made a sussy rasping noise.
+Uncle Vernon made a rasping noise that was just not it.
 
 "I demand that you leave at once, sir!" he said, completely torying up. "You are breaking and entering!"
 
-"Ah, shut up, Dursley, yeh total unit," said the hella tall dude; he reached over the back of the sofa, jerked the gun out of Uncle Vernon's hands, bent it into a knot as easily as if it had been made of rubber, and threw it into a corner of the room.
+"Ah, take several seats, Dursley, yeh total unit," said the hella tall dude; he reached over the back of the sofa, jerked the gun out of Uncle Vernon's hands, bent it into a knot as easily as if it had been made of rubber, and threw it into a corner of the room.
 
 Uncle Vernon made another sussy baka noise, like a mouse being unalived. No more Karen-ing for him.
 
-"Any road, -- Harry," said the giant, turning his back on the Dursleys in peak hot girl fashion, "a very happy birthday to yeh. Got summat fer yeh here -- I mighta sat on it at some point, but it'll taste all right."
+"Any road, -- Harry," said the giant, turning his back on the Dursleys in peak hot girl fashion, "a very happy birthday to yeh. Got summat fer yeh here -- I mighta sat on it at some point, but it'll still be bussin'."
 
 From an inside pocket of his black overcoat he pulled a slightly squashed box. Harry opened it with scared fingers. Inside was a large, sticky chocolate cake with 'Happy Birthday Harry' written on it in nuclear-green icing.
 
-Harry looked up at the Mt Giant Mc Beary-face. He meant to say tyvm, but a smooth brain moment had him saying, "Dude,Who are you?"
+Harry looked up at the Mt Giant Mc Beary-face. He meant to say tyvm, but in a total L fashion he said, "Dude, Who are you?"
 
 The giant lol'd.
 
@@ -52,7 +52,7 @@ The giant lol'd.
 
 "Hurry up with that tea, will ya?" he said, gesturing at the Fam. Dursley. "I'd not say no ter summat a tad more prime, if yeh've got it, mind."
 
-His eyes fell on the empty grate with the shriveled crisp packets in it and he snorted. He bent down over the fireplace; they couldn't see what he was doing but when he drew back a second later, there was a thiccc fire there. It filled the whole damp hut with flickering light and Harry felt the warmth wash over him as though he'd sunk into a hot bath.
+His eyes fell on the empty grate with the shriveled crisp packets in it and he snorted. He bent down over the fireplace; they couldn't see what he was doing but when he drew back a second later, there was a thiccc fire there. It filled the whole damp hut with flickering light and Harry felt the warmth wash over him as though he'd sunk into a dank bath.
 
 The giant sat back down on the sofa, which sagged under his weight, and began taking all sorts of things out of the pockets of his coat: a copper kettle, a squashy package of sausages, a poker, a teapot, several chipped mugs, and a bottle of some amber liquid that he took a swig from before starting to make tea. Soon the hut was full of the sound and smell of sizzling sausage. Nobody said a thing while the giant was working, but as he slid the first six fat, juicy, slightly burnt sausages from the poker, Dudley fidgeted a little. Uncle Vernon said sharply, "Don't touch anything he gives you, Dudley."
 
@@ -74,7 +74,7 @@ Hagrid looked shooketh.
 
 "What shit?" asked Harry.
 
-"WHAT SHIT?" Hagrid thundered. "Now let him cook!"
+"WHAT SHIT?" Hagrid thundered. "This ain't it!"
 
 He had leapt to his feet. Boi was amgery, no cap. The Dursleys were triggered against the wall.
 
@@ -100,7 +100,7 @@ Uncle Vernon, who had gone peak white, whispered something that sounded like "Mi
 
 "Yeh don' know... yeh don' know... " Hagrid ran his fingers through his hair, fixing Harry with a bewildered stare.
 
-"Yeh don' know what yeh are?" he said finally.
+"Yeh don' know what yeh are? No cap?" he said finally.
 
 Uncle Vernon suddenly found his voice.
 
@@ -156,9 +156,9 @@ Weather's horrible. Hope you're well.
 
 Hagrid
 
-Hagrid rolled up the note, gave it to the owl, which clamped it in its beak, went to the door, and threw the owl out into the storm. Then he came back and sat down as though this was as normal as talking on the telephone.
+Hagrid rolled up the note, gave it to the owl, which clamped it in its beak, went to the door, and yeeted the owl out into the storm. Then he came back and sat down as though this was as normal as talking on the telephone.
 
-Harry realized his mouth was open and closed it quickly.
+Harry realized he was catching flies and closed his mouth quickly.
 
 "Where was I?" said Hagrid, but at that moment, Uncle Vernon, still ashen-faced but looking very angry, moved into the firelight.
 
@@ -170,13 +170,13 @@ Hagrid grunted.
 
 "A what?" said Harry, interested.
 
-"A Muggle," said Hagrid, "Bit, rude, if I'm honest, but, if the shoe fit, yanno? Means No-Mag.. An' it's your bad luck you  grew up in a family o' the biggest Muggles I ever laid eyes on."
+"A Muggle," said Hagrid, "Bit, rude, if I'm honest, but, if the shoe fit, yanno? Means No-Mag.. An' it's your bad luck you  grew up in a fam o' the high-key biggest Muggles I ever laid eyes on."
 
 "We swore when we took him in we weren't having it," fumed Uncle Vernon, proper mad like, "swore we'd stamp it out of him! Wizard indeed!"
 
 "You knew ?" said Harry. "You knew I'm a -- a wizard?"
 
-"Knew!" Aunt Petunia full on Karen'd suddenly. "Knew! Of course we knew! How could you not be, my bloody sister being what she was? Oh, she got a letter just like that and disappeared off to that -- that school -- and came home every school break with her pockets full of frog spawn, turning teacups into rats. I was lit the only one who saw her for what she was -- a freak! But for my mother and father, oh no, they were All Lily All The Time, they were complete fanboi about having a witch in the family!"
+"Knew!" Aunt Petunia full on Karen'd suddenly. "Knew! Of course we knew! How could you not be, my bloody pick-me sister being what she was? Oh, she got a letter just like that and disappeared off to that -- that school -- and came home every school break with her pockets full of frog spawn, turning teacups into rats. I was lit the only one who saw her for what she was -- a freak! But for my mother and father, oh no, they were All Lily All The Time, they were complete fanboi about having a witch in the family!"
 
 She stopped to draw a deep breath and then went ranting on. It seemed she had been wanting to say all this for years.
 
@@ -190,7 +190,7 @@ Harry had gone pale as poss. As soon as he found his voice he said, "Blown up? Y
 
 The anger faded from Hagrid's face. He looked suddenly anxious.
 
-"I never expected this," he said, in a low, worried voice. "I had no idea, when Dumbledore told me there might be trouble gettin' hold of yeh, how much yeh didn't know. Ah, Harry, I don' know if I'm the right person ter tell yeh -- but someone's gotta -- yeh can't go off ter Hogwarts not knowin'."
+"I never expected this," he said, in a low, worried voice. "I had no idea, when Dumbledore told me there might be trouble gettin' hold of yeh, how much yeh didn't know. Ah, Harry, I low-key don' know if I'm the right person ter tell yeh -- but someone's gotta -- yeh can't go off ter Hogwarts not knowin'."
 
 He threw shade at the Dursleys.
 
@@ -210,7 +210,7 @@ Hagrid gulped, but no words came out.
 
 "Could you write it down?" Harry suggested.
 
-"Nah -- can't spell it. All right -- Voldemort." Hagrid shuddered. "Don' make me say it again. Anyway, this -- this wizard, about twenty years ago now, started gaining likes, follows.  Some were afraid and thought they'd be safer wiv' Dictator-face , some just wanted a bit o' his power, 'cause he was gettin' himself power, all right. Dark days, Harry. Didn't know who ter trust, didn't dare get friendly with strange wizards or witches... terrible things happened. Proper brown trousers time, no lie. He was takin' over. 'Course, some stood up to him -- an' he unalived 'em. Horribly. One o' the only safe places left was Hogwarts. Reckon Dumbledore's the only one You-Know-Who was afraid of. Didn't dare try takin' the school, not jus' then, anyway.
+"Nah -- can't spell it. All right -- Voldemort." Hagrid shuddered. "High-key don' make me say it again. Anyway, this -- this wizard, about twenty years ago now, started gaining likes, follows.  Some were afraid and thought they'd be safer wiv' Dictator-face , some just wanted a bit o' his rizz, 'cause he was aura-farming all over, all right. Dark days, Harry. Didn't know who ter trust, didn't dare get friendly with strange wizards or witches... terrible things happened. Proper brown trousers time, no lie. He was takin' over. 'Course, some stood up to him -- an' he unalived 'em. Horribly. One o' the only safe places left was Hogwarts. Reckon Dumbledore's the only one You-Know-Who was afraid of. Didn't dare try takin' the school, not jus' then, anyway.
 
 "Now, yer mum an' dad were as good a witch an' wizard as I ever knew. Head boy an' girl at Hogwarts in their day! Suppose the myst'ry is why You-Know-Who never tried to get 'em on his side,... probably had intel they were too close ter Dumbledore ter want anythin' ter do with the Dark Side.
 
