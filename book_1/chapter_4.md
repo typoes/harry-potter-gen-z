@@ -242,7 +242,7 @@ Harry, meanwhile, still had questions to ask, hundreds of them.
 
 "Good question, Harry. Disappeared. Vanished. Same night he tried ter ring up the curtain on your ass. Makes yeh even more famous. That's the biggest myst'ry, see... he was gettin' more an' more powerful -- why'd he go?
 
-"Some say he died. Complete balls, in my opinion. Dunno if he had enough human left in him to die. Some say he's still out there, bidin' his time, like, but I don' believe it. People who was on his side came back ter ours. Some of 'em came outta some kinda "trances". Don' reckon they would've done if they thoughthe was comin' back.
+"Some say he died. Complete balls, in my opinion. Dunno if he had enough human left in him to die. Some say he's still out there, bidin' his time, like, but I don' believe it. People who was on his side came back ter ours. Some of 'em came outta some kinda "trances". Don' reckon they would've done if they thought he was comin' back.
 
 "Most of us reckon he's still out there somewhere but can't online his power. Too weak to carry on. 'Cause somethin' about you finished him, Harry. There was somethin' goin' on that night he hadn't counted on -- I dunno what it was, no one does -- but somethin' about you dropped him, straight up."
 

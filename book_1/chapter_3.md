@@ -189,7 +189,7 @@ They drove. And they drove. Even Aunt Petunia didn’t dare ask where they were 
 
 “Shake ’em off… shake ’em off,” he would mutter whenever he did this.
 
-They didn’t stop to eat or drink all day. By nightfall Dudley was howling. He’d never had such a bad day in his life. He was hungry, he’d missed five television programs he’d wanted to see, and he’d never gone so long without blowing up an alien on his computer.
+They didn’t stop to eat or drink all day. By nightfall Dudley was howling. He’d never had such a bad day in his life. He was hungry, he’d missed five Mr. Beast videos he’d wanted to see, and he’d never gone so long without getting a Fortnite Victory Royale.
 
 Uncle Vernon stopped at last outside a gloomy-looking hotel on the outskirts of a big city. Dudley and Harry shared a room with twin beds and damp, musty sheets. Dudley snored but Harry stayed awake, sitting on the windowsill, staring down at the lights of passing cars and wondering…
 
@@ -217,9 +217,9 @@ Harry made a grab for the letter but Uncle Vernon knocked his hand out of the wa
 
 It started to rain. Great drops beat on the roof of the car. Dudley sniveled.
 
-“It’s Monday,” he told his mother. “The Great Humberto’s on tonight. I want to stay somewhere with a television.”
+“It’s Monday,” he told his mother. “A new Mr. Beast video drops tonight. I want to stay somewhere with wifi.”
 
-Monday. This reminded Harry of something. If it was Monday — and you could usually count on Dudley to know the days the week, because of television — then tomorrow, Tuesday, was Harry’s eleventh birthday. Of course, his birthdays were never exactly fun — last year, the Dursleys had given him a coat hanger and a pair of Uncle Vernon’s old socks. Still, you weren’t eleven every day.
+Monday. This reminded Harry of something. If it was Monday — and you could usually count on Dudley to know the days the week, because of youtube — then tomorrow, Tuesday, was Harry’s eleventh birthday. Of course, his birthdays were never exactly fun — last year, the Dursleys had given him a coat hanger and a pair of Uncle Vernon’s old socks. Still, you weren’t eleven every day.
 
 Uncle Vernon was back and he was smiling. He was also carrying a long, thin package and didn’t answer Aunt Petunia when she asked what he’d bought.
 
